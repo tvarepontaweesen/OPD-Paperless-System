@@ -4,7 +4,7 @@ A comprehensive System Analysis & Design (SA&D) and UX/UI prototyping project ai
 
 ---
 
-##  Project Objectives & Impact
+##  Project Objectives
 
 * Eliminate redundant paper-based forms and manual document scanning across the entire outpatient journey including check-in, screening, diagnosis, lab/imaging, billing, and pharmacy.
 * Eliminate manual drug order re-entry and reduce the risk of mismatched patient records (HN/VN).
@@ -25,7 +25,7 @@ A comprehensive System Analysis & Design (SA&D) and UX/UI prototyping project ai
 
 ---
 
-##  Tools & Technologies
+##  Tools 
 
 * **Analysis & Modeling:** Microsoft Visio (DFD, UML, Activity & Sequence Diagrams), SRS
 * **Database:** Relational Database Design (ERD, 3NF Normalization, Data Dictionary)
