@@ -12,7 +12,7 @@ A comprehensive System Analysis & Design (SA&D) and UX/UI prototyping project ai
 
 ---
 
-##  Key Deliverables
+##  Core Features
 
 * **Business & System Analysis:** Fishbone Diagram, SWOT Analysis, Software Requirements Specification (SRS), System Request & Scope.
 * **Process Modeling:** Data Flow Diagrams (DFD Levels 0–2), **12 Activity and Sequence Diagrams**, Use Case Diagram, and Class Diagram created with Microsoft Visio.
